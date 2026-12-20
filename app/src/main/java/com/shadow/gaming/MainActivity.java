@@ -10,7 +10,6 @@ import android.widget.Button;
 import android.widget.Toast;
 
 public class MainActivity extends Activity {
-
     @Override
     protected void onCreate(Bundle b) {
         super.onCreate(b);
@@ -54,7 +53,6 @@ public class MainActivity extends Activity {
         layout.addView(sensitivity);
         layout.addView(talk);
         layout.addView(screen);
-
         setContentView(layout);
 
         sensitivity.setOnClickListener(v ->
